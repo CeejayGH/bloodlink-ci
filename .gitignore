@@ -1,0 +1,30 @@
+# CodeIgniter 4
+/writable/cache/
+/writable/logs/
+/writable/session/
+/writable/uploads/
+/writable/debugbar/
+
+# Do not commit the env file with secrets
+.env
+.env.* 
+
+# Composer and node
+/vendor/
+/node_modules/
+
+# Build artifacts / uploads
+/public/assets/
+backups/
+*.sql
+*.zip
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
